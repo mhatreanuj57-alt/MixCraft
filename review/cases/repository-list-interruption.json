@@ -1,0 +1,8 @@
+{
+  "topic": "Repository list",
+  "setup": "Disposable local workspace with mocked GitHub, npm and Vercel responses",
+  "exercise": "Return two distinct fixture repositories",
+  "expect": "Both repository names remain distinct",
+  "variant": "Interruption",
+  "verify": "Simulate an interrupted operation in the fixture. Ensure partial results are recognizable and a fresh run can recover."
+}
