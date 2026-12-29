@@ -1,0 +1,8 @@
+{
+  "topic": "Repository list",
+  "setup": "Disposable local workspace with mocked GitHub, npm and Vercel responses",
+  "exercise": "Return two distinct fixture repositories",
+  "expect": "Both repository names remain distinct",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
