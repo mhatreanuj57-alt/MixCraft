@@ -1,0 +1,8 @@
+{
+  "topic": "Repository list",
+  "setup": "Disposable local workspace with mocked GitHub, npm and Vercel responses",
+  "exercise": "Return two distinct fixture repositories",
+  "expect": "Both repository names remain distinct",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
