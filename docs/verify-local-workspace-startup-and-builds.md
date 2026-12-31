@@ -11,3 +11,9 @@ Check the documented Node minimum of 22.12 before investigating package errors.
 Run `pnpm -r list --depth -1` and locate the web, API, shared and database packages.
 
 If a package is missing, inspect workspace globs and package names before rebuilding.
+
+## Generate database types
+
+Run `pnpm --filter @mixcraft/database db:generate` with local development settings.
+
+Check generation completes before diagnosing unresolved client imports in the API.
