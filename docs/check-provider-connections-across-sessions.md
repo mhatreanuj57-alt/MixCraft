@@ -17,3 +17,9 @@ Compare package scope and name together to distinguish similarly named packages.
 Choose a test deployment with a known project and environment.
 
 Verify the displayed project and environment agree before following any deployment link.
+
+## Exercise a cancelled authorization
+
+Start a provider connection in a development workspace and cancel at the consent screen.
+
+Return to the app. A cancellation must not appear as a connected provider.
