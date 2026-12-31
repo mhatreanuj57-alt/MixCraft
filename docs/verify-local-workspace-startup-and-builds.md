@@ -17,3 +17,9 @@ If a package is missing, inspect workspace globs and package names before rebuil
 Run `pnpm --filter @mixcraft/database db:generate` with local development settings.
 
 Check generation completes before diagnosing unresolved client imports in the API.
+
+## Verify build order
+
+Run `pnpm build` in a clean local checkout and note the first failed package.
+
+Check shared and database outputs before treating downstream import errors as independent failures.
