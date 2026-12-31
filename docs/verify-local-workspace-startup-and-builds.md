@@ -23,3 +23,9 @@ Check generation completes before diagnosing unresolved client imports in the AP
 Run `pnpm build` in a clean local checkout and note the first failed package.
 
 Check shared and database outputs before treating downstream import errors as independent failures.
+
+## Separate type and lint failures
+
+Run `pnpm typecheck` and `pnpm lint` separately.
+
+Record the failing package and command. A passing type check does not cover lint rules.
