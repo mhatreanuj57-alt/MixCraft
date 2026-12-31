@@ -23,3 +23,9 @@ Verify the displayed project and environment agree before following any deployme
 Start a provider connection in a development workspace and cancel at the consent screen.
 
 Return to the app. A cancellation must not appear as a connected provider.
+
+## Verify session separation
+
+Use two disposable accounts in separate browser profiles with distinct provider connections.
+
+Confirm each dashboard shows only its own connection metadata. Keep tokens out of screenshots.
